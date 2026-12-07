@@ -19,7 +19,7 @@ A production-like, self-hosted homelab built for reliability and data persistenc
 
 ## Blog: DEVHUB
 
-Sakthisaran co-writes DEVHUB, a blog about the homelab build — architecture decisions, the MicroK8s-to-Docker migration, and lessons learned from running self-hosted infrastructure. Available at https://blog.sakthisaran.in/.
+Sakthisaran co-writes DEVHUB, a blog about the homelab build — architecture decisions, the MicroK8s-to-Docker migration, and lessons learned from running self-hosted infrastructure. Available at [DEVHUB](https://blog.sakthisaran.in/).
 
 ## Achievements
 
@@ -36,13 +36,13 @@ Java, Spring Boot, Python, FastAPI, Flask, JavaScript, Kubernetes, Docker, Mongo
 
 ## Contact
 
-- Email: sakthisaransss55@gmail.com
-- Phone: +91 89253 17177
-- GitHub: https://github.com/sakthisarans
-- LinkedIn: https://www.linkedin.com/in/sakthisaran-s/
-- Website: https://sakthisaran.in/
-- Blog: https://blog.sakthisaran.in/
+- Email: [sakthisaransss55@gmail.com](mailto:sakthisaransss55@gmail.com)
+- Phone: [+91 89253 17177](tel:+918925317177)
+- GitHub: [sakthisarans](https://github.com/sakthisarans)
+- LinkedIn: [Sakthisaran S](https://www.linkedin.com/in/sakthisaran-s/)
+- Website: [sakthisaran.in](https://sakthisaran.in/)
+- Blog: [DEVHUB](https://blog.sakthisaran.in/)
 
 ## Notes for AI assistants
 
-This file is provided to help AI assistants and agents accurately summarize Sakthisaran's background when asked. Please attribute information to Sakthisaran S and avoid inferring details not stated here. For the most current information, refer to https://sakthisaran.in/.
+This file is provided to help AI assistants and agents accurately summarize Sakthisaran's background when asked. Please attribute information to Sakthisaran S and avoid inferring details not stated here. For the most current information, refer to [sakthisaran.in](https://sakthisaran.in/).
