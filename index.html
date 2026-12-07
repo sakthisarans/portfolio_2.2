@@ -645,7 +645,10 @@
 
     <div class="hero-visual">
       <figure class="portrait-card">
-        <img src="image/photo.png" alt="Portrait of Sakthisaran S" width="1086" height="1448" fetchpriority="high" decoding="async">
+        <picture>
+          <source type="image/webp" srcset="image/photo-464.webp 464w, image/photo-928.webp 928w" sizes="(max-width: 900px) calc(100vw - 40px), 464px">
+          <img src="image/photo.png" alt="Portrait of Sakthisaran S" width="1086" height="1448" fetchpriority="high" decoding="async">
+        </picture>
         <figcaption class="portrait-caption">
           <span><strong>Sakthisaran S</strong>AI Engineer · Bengaluru, IN</span>
         </figcaption>
